@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <title>Plasma — медиаклиент для Android TV</title>
+  <style>
+    :root { color-scheme: dark; --bg:#101114; --surface:#191a1f; --text:#f4f3f8; --muted:#b4b1bd; --accent:#b99aff; --line:#34323c; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,sans-serif; }
+    main { width:min(900px, calc(100% - 36px)); margin:8vh auto; }
+    header, section { padding:clamp(24px,5vw,48px); border:1px solid var(--line); border-radius:20px; background:var(--surface); }
+    section { margin-top:20px; }
+    h1 { margin:0 0 12px; font-size:clamp(2.2rem,8vw,4rem); line-height:1.1; }
+    h2 { margin-top:0; }
+    p { color:var(--muted); max-width:68ch; }
+    a { color:var(--accent); text-underline-offset:4px; }
+    nav { display:flex; flex-wrap:wrap; gap:18px; margin-top:28px; }
+    .brand { color:var(--accent); font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+    .language { border-top:1px solid var(--line); margin-top:28px; padding-top:20px; }
+    footer { color:var(--muted); padding:24px 4px; font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">Plasma</div>
+      <h1>Медиаклиент для Android TV и Google TV</h1>
+      <p>Plasma помогает находить фильмы и сериалы в каталоге TMDB, подключать источники поиска раздач и смотреть выбранное на телевизоре. Используйте приложение только для контента, который разрешено получать и смотреть.</p>
+      <nav aria-label="Документы">
+        <a href="https://plasma-media.github.io/privacy/">Политика конфиденциальности</a>
+        <a href="https://plasma-media.github.io/terms/">Условия использования</a>
+        <a href="https://github.com/plasma-media">Проект plasma-media на GitHub</a>
+      </nav>
+      <div class="language" lang="en">
+        <h2>Plasma for Android TV and Google TV</h2>
+        <p>Plasma helps you discover movies and series using TMDB, connect torrent search sources, and watch selected media on your TV. Use the app only for content you are allowed to access and watch.</p>
+        <nav aria-label="Documents">
+          <a href="https://plasma-media.github.io/privacy/">Privacy policy</a>
+          <a href="https://plasma-media.github.io/terms/">Terms of use</a>
+          <a href="https://github.com/plasma-media">plasma-media on GitHub</a>
+        </nav>
+      </div>
+    </header>
+    <footer>© Plasma · <a href="https://github.com/plasma-media/plasma-media.github.io/issues">Связаться через GitHub Issues / Contact via GitHub Issues</a></footer>
+  </main>
+</body>
+</html>

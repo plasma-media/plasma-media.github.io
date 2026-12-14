@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <title>Политика конфиденциальности — Plasma</title>
+  <style>
+    :root { color-scheme:dark; --bg:#101114; --surface:#191a1f; --text:#f4f3f8; --muted:#b4b1bd; --accent:#b99aff; --line:#34323c; }
+    * { box-sizing:border-box; } body { margin:0; background:var(--bg); color:var(--text); font:16px/1.7 system-ui,sans-serif; }
+    main { width:min(900px,calc(100% - 36px)); margin:6vh auto; } article { padding:clamp(24px,5vw,48px); border:1px solid var(--line); border-radius:20px; background:var(--surface); }
+    h1 { font-size:clamp(2rem,7vw,3.4rem); line-height:1.15; } h2 { margin-top:2em; font-size:1.3rem; }
+    p,li { color:var(--muted); } a { color:var(--accent); text-underline-offset:4px; } nav { margin:20px 0 32px; } .date { color:var(--muted); }
+  </style>
+</head>
+<body><main><article id="ru">
+  <nav><a href="https://plasma-media.github.io/">← Plasma</a> · <a href="#ru">RU</a> · <a href="#en">EN</a></nav>
+  <h1>Политика конфиденциальности</h1>
+  <p class="date">Вступает в силу: 2026-12-14</p>
+  <p>Эта политика описывает данные, которые обрабатывает Plasma — медиаклиент для Android TV и Google TV.</p>
+
+  <h2>Что хранится на устройстве</h2>
+  <p>Приложение хранит локально настройки, профили, историю просмотра, прогресс, избранное и связанные пользовательские данные. Они остаются на устройстве и доступны без облачной синхронизации.</p>
+  <p>Пароли, ключи API и OAuth-токены не входят в синхронизируемые данные. OAuth-токены облачных провайдеров сохраняются на устройстве в защищённом хранилище на основе Android Keystore. Синхронизируемые данные в файловых облаках хранятся в JSON без шифрования содержимого; доступ к ним контролируется соответствующей учётной записью.</p>
+
+  <h2>Синхронизация</h2>
+  <p>Если вы подключаете синхронизацию, выбранный вами провайдер получает данные, нужные для синхронизации между вашими устройствами:</p>
+  <ul>
+    <li>Google Drive: доступ ограничен областью OAuth <code>drive.file</code> и файлами, используемыми приложением.</li>
+    <li>Microsoft OneDrive: данные хранятся в отдельной папке приложения (app folder).</li>
+    <li>Яндекс Диск: данные хранятся в папке приложения.</li>
+    <li>Plasma Sync: данные передаются на сервер, адрес которого вы указали и подключили.</li>
+  </ul>
+  <p>Использование облачной синхронизации необязательно. Отключение провайдера не удаляет локальные данные и само по себе не гарантирует удаление уже сохранённой облачной копии.</p>
+
+  <h2>Каталог и поиск</h2>
+  <p>Для показа каталога и метаданных приложение обращается к TMDB. Поиск раздач выполняется через серверы, указанные или выбранные вами в приложении. Запросы к этим сервисам передают им информацию, необходимую для выполнения запроса, например поисковую строку или идентификатор фильма/сериала, а также сетевые данные, необходимые для соединения.</p>
+
+  <h2>Пульт телефона</h2>
+  <p>Функция пульта телефона работает в локальной сети. Она не является синхронизацией данных между устройствами и не предоставляет доступ к облачным данным.</p>
+
+  <h2>Аналитика и реклама</h2>
+  <p>В исходном коде версии приложения, описанной этой политикой, не обнаружены SDK телеметрии, аналитики или рекламы. Сторонние сервисы, к которым приложение обращается по выбранным вами функциям, могут обрабатывать сетевые запросы согласно собственным политикам.</p>
+
+  <h2>Как удалить данные или отозвать доступ</h2>
+  <ol>
+    <li>Отключите облачный провайдер в настройках синхронизации Plasma.</li>
+    <li>При необходимости удалите папку или файлы Plasma непосредственно в хранилище соответствующего сервиса.</li>
+    <li>Отзовите доступ приложения в настройках аккаунта: <a href="https://myaccount.google.com/connections">Google</a>, <a href="https://account.live.com/consent/Manage">Microsoft</a>, <a href="https://id.yandex.com/security">Яндекс</a>.</li>
+    <li>Локальные данные можно удалить, очистив данные приложения или удалив Plasma с устройства.</li>
+  </ol>
+  <p>Отзыв разрешения предотвращает дальнейший доступ через соответствующую авторизацию, но не всегда удаляет уже созданные файлы в облаке. Удалите их отдельно в облачном хранилище.</p>
+
+  <h2>Контакт</h2>
+  <p>Вопросы по этой политике: <a href="https://github.com/plasma-media/plasma-media.github.io/issues">GitHub Issues сайта Plasma</a>.</p>
+
+  <section id="en" lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective date: 2026-12-14</p>
+    <p>This policy describes data processed by Plasma, a media client for Android TV and Google TV.</p>
+    <h2>Data stored on your device</h2>
+    <p>The app stores settings, profiles, viewing history, playback progress, favorites, and related user data locally. They remain on your device and are available without cloud sync.</p>
+    <p>Passwords, API keys, and OAuth tokens are not included in synced data. OAuth tokens for cloud providers are stored on your device in protected storage based on Android Keystore. Data synced to file based cloud services is stored as JSON without content encryption; access is controlled by the corresponding account.</p>
+    <h2>Synchronization</h2>
+    <p>If you enable sync, the provider you select receives the data needed to synchronize your devices:</p>
+    <ul><li>Google Drive: access is limited to the OAuth <code>drive.file</code> scope and files used by the app.</li><li>Microsoft OneDrive: data is stored in a dedicated app folder.</li><li>Yandex Disk: data is stored in the app folder.</li><li>Plasma Sync: data is sent to the server address you entered and connected to.</li></ul>
+    <p>Cloud sync is optional. Disconnecting a provider does not delete local data and does not by itself guarantee deletion of an existing cloud copy.</p>
+    <h2>Catalog and search</h2>
+    <p>To show catalog items and metadata, the app connects to TMDB. Torrent searches use servers you entered or selected in the app. Requests send those services information needed to fulfill the request, such as a search query or a movie/series identifier, along with network data required to connect.</p>
+    <h2>Phone remote</h2>
+    <p>The phone remote works on the local network. It is not device to device data synchronization and does not provide access to cloud data.</p>
+    <h2>Analytics and advertising</h2>
+    <p>No telemetry, analytics, or advertising SDKs were found in the source code of the app version covered by this policy. Third party services used for features you choose may process network requests under their own policies.</p>
+    <h2>Deleting data or revoking access</h2>
+    <ol><li>Disconnect the cloud provider in Plasma sync settings.</li><li>If needed, delete the Plasma folder or files directly in that service's storage.</li><li>Revoke the app's access in your account settings: <a href="https://myaccount.google.com/connections">Google</a>, <a href="https://account.live.com/consent/Manage">Microsoft</a>, <a href="https://id.yandex.com/security">Yandex</a>.</li><li>Local data can be deleted by clearing the app's data or uninstalling Plasma from your device.</li></ol>
+    <p>Revoking permission prevents further access through that authorization, but may not delete files already created in the cloud. Delete those separately in the cloud storage.</p>
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="https://github.com/plasma-media/plasma-media.github.io/issues">Plasma website GitHub Issues</a>.</p>
+  </section>
+</article></main></body></html>
